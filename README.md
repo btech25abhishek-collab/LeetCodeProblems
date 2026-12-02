@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0242-valid-anagram) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0383-ransom-note](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0383-ransom-note) |
+| [0394-decode-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0520-detect-capital](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0520-detect-capital) |
 | [0583-delete-operation-for-two-strings](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0583-delete-operation-for-two-strings) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0173-binary-search-tree-iterator](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0173-binary-search-tree-iterator) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
+| [0394-decode-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0021-merge-two-sorted-lists) |
+| [0394-decode-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0394-decode-string) |
 ## Design
 |  |
 | ------- |
