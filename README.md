@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0216-combination-sum-iii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0216-combination-sum-iii) |
+| [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0713-subarray-product-less-than-k) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0713-subarray-product-less-than-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0394-decode-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0880-decoded-string-at-index](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0880-decoded-string-at-index) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
 ## Matrix
 |  |
@@ -251,4 +255,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0173-binary-search-tree-iterator) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
