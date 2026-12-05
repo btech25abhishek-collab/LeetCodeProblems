@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
+| [0636-exclusive-time-of-functions](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0636-exclusive-time-of-functions) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
+| [0636-exclusive-time-of-functions](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0636-exclusive-time-of-functions) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0880-decoded-string-at-index](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0880-decoded-string-at-index) |
