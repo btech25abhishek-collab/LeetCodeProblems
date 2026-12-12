@@ -1,15 +1,17 @@
+import java.util.Arrays;
+
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        boolean duplicate =false;
-        int i=0; int j=nums.length-1;
-        while(i<nums.length){
-        while(j>=0){
-            if(nums[i]==nums[j]){
-                duplicate=true; 
+
+        Arrays.sort(nums);
+
+        for (int i = 1; i < nums.length; i++) {
+
+            if (nums[i] == nums[i - 1]) {
+                return true;
             }
-            j--;
-            }    
-            i++;
-        }return duplicate;
+        }
+
+        return false;
     }
 }
