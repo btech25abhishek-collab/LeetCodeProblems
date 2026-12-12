@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
 | [0825-friends-of-appropriate-ages](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0825-friends-of-appropriate-ages) |
+| [0844-backspace-string-compare](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0925-long-pressed-name](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0925-long-pressed-name) |
 ## Greedy
 |  |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0583-delete-operation-for-two-strings) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0791-custom-sort-string) |
+| [0844-backspace-string-compare](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0880-decoded-string-at-index](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0880-decoded-string-at-index) |
 | [0916-word-subsets](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0916-word-subsets) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0735-asteroid-collision) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
+| [0844-backspace-string-compare](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0880-decoded-string-at-index](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0880-decoded-string-at-index) |
 | [0901-online-stock-span](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0946-validate-stack-sequences) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Linked List
