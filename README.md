@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0216-combination-sum-iii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0216-combination-sum-iii) |
 | [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
+| [0485-max-consecutive-ones](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0636-exclusive-time-of-functions](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0636-exclusive-time-of-functions) |
