@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0090-subsets-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0268-missing-number) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0027-remove-element) |
 | [0160-intersection-of-two-linked-lists](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0283-move-zeroes) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0357-count-numbers-with-unique-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0357-count-numbers-with-unique-digits) |
 ## Enumeration
