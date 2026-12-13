@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
 | [0485-max-consecutive-ones](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
+| [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0636-exclusive-time-of-functions](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0636-exclusive-time-of-functions) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0383-ransom-note) |
+| [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0791-custom-sort-string) |
 | [0916-word-subsets](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0916-word-subsets) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0713-subarray-product-less-than-k) |
 ## Backtracking
 |  |
