@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0090-subsets-ii) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0037-sudoku-solver) |
+| [0054-spiral-matrix](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0054-spiral-matrix) |
 | [0079-word-search](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0079-word-search) |
 | [0835-image-overlap](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0835-image-overlap) |
 ## Bit Manipulation
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
