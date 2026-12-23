@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0791-custom-sort-string) |
+| [0895-maximum-frequency-stack](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0895-maximum-frequency-stack) |
 | [0916-word-subsets](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0916-word-subsets) |
 | [0966-vowel-spellchecker](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0966-vowel-spellchecker) |
 | [1079-letter-tile-possibilities](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/1079-letter-tile-possibilities) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0844-backspace-string-compare](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0880-decoded-string-at-index](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0880-decoded-string-at-index) |
+| [0895-maximum-frequency-stack](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0946-validate-stack-sequences](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0946-validate-stack-sequences) |
@@ -319,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0173-binary-search-tree-iterator) |
+| [0895-maximum-frequency-stack](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0901-online-stock-span) |
 ## Binary Search Tree
 |  |
@@ -332,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0456-132-pattern](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0456-132-pattern) |
+| [0895-maximum-frequency-stack](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0895-maximum-frequency-stack) |
 ## Data Stream
 |  |
 | ------- |
