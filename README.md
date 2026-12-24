@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
 | [0636-exclusive-time-of-functions](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0636-exclusive-time-of-functions) |
+| [0641-design-circular-deque](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0641-design-circular-deque) |
 | [0682-baseball-game](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0713-subarray-product-less-than-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0735-asteroid-collision) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0641-design-circular-deque](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0641-design-circular-deque) |
 | [0933-number-of-recent-calls](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0933-number-of-recent-calls) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Simulation
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0021-merge-two-sorted-lists) |
 | [0160-intersection-of-two-linked-lists](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
+| [0641-design-circular-deque](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0641-design-circular-deque) |
 | [1019-next-greater-node-in-linked-list](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/1019-next-greater-node-in-linked-list) |
 ## Tree
 |  |
@@ -322,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0173-binary-search-tree-iterator) |
+| [0641-design-circular-deque](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0641-design-circular-deque) |
 | [0895-maximum-frequency-stack](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0895-maximum-frequency-stack) |
 | [0901-online-stock-span](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0933-number-of-recent-calls) |
