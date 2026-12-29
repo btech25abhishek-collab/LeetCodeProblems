@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0622-design-circular-queue) |
 | [0636-exclusive-time-of-functions](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0636-exclusive-time-of-functions) |
 | [0641-design-circular-deque](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0641-design-circular-deque) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0045-jump-game-ii) |
 | [0402-remove-k-digits](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0402-remove-k-digits) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0881-boats-to-save-people](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0881-boats-to-save-people) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0560-subarray-sum-equals-k](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
+| [0621-task-scheduler](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0621-task-scheduler) |
 | [0763-partition-labels](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0763-partition-labels) |
 | [0791-custom-sort-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0791-custom-sort-string) |
 | [0895-maximum-frequency-stack](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0895-maximum-frequency-stack) |
@@ -150,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0414-third-maximum-number) |
 | [0611-valid-triangle-number](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0611-valid-triangle-number) |
+| [0621-task-scheduler](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0621-task-scheduler) |
 | [0769-max-chunks-to-make-sorted](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0769-max-chunks-to-make-sorted) |
 | [0791-custom-sort-string](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0791-custom-sort-string) |
 | [0825-friends-of-appropriate-ages](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0825-friends-of-appropriate-ages) |
@@ -256,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0383-ransom-note) |
+| [0621-task-scheduler](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0621-task-scheduler) |
 | [1079-letter-tile-possibilities](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/1079-letter-tile-possibilities) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Depth-First Search
@@ -359,4 +364,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0169-majority-element) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/btech25abhishek-collab/LeetCodeProblems/tree/master/0621-task-scheduler) |
 <!---LeetCode Topics End-->
